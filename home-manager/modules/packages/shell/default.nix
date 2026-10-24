@@ -35,6 +35,8 @@
 			eci-progress = "eciprogress";
 			star-pass-progress = "starpassprogress";
 			compress-video = "compressvideo";
+			git-reset-submodules = "git submodule update --checkout --force --recursive";
+			gitresetsubmodules = "git-reset-submodules";
 		};
 		init-extra = ''
 			killport() {

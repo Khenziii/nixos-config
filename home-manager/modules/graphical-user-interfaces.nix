@@ -7,6 +7,10 @@
 		#   enable = true;
 		#   icon.enable = true;
 		# };
+		gtk4.theme = {
+			name = "Fluent-Dark";
+			package = pkgs.fluent-gtk-theme;
+		};
 		theme = {
 			name = "Fluent-Dark";
 			package = pkgs.fluent-gtk-theme;

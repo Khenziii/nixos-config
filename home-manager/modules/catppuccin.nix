@@ -3,6 +3,7 @@
 	# because some of my dotfiles are
 	# conflicting with all the available themes.
 	catppuccin = {
+		autoEnable = false;
 		flavor = "mocha";
 		accent = "mauve";
 		kvantum = {

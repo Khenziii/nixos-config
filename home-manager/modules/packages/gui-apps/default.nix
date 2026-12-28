@@ -9,6 +9,8 @@
 		./atlauncher.nix # lunar client is being used instead.
 		./postman.nix # hoppscotch is used instead. ./netflix.nix
 		./screenkey.nix # showmethekey is used instead.
+		./whatsapp-for-linux.nix # This package is no longer maintained.
+		./cisco-packet-tracer_9.nix # TODO: bring this back later.
 		./netflix.nix
 		./soundnode.nix
 		./sherloq.nix

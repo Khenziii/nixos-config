@@ -4,8 +4,8 @@
 		# See: https://github.com/catppuccin/gtk/issues/262
 		# What a shame ;(
 		# catppuccin = {
-		#   enable = true;
-		#   icon.enable = true;
+		#	enable = true;
+		#	icon.enable = true;
 		# };
 		gtk4.theme = {
 			name = "Fluent-Dark";

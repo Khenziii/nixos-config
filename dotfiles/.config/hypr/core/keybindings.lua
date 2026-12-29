@@ -1,5 +1,3 @@
--- TODO: confirm that this works
-
 local terminal = "kitty"
 local safety_terminal = "konsole"
 local browser = "firefox"

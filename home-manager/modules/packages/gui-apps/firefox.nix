@@ -11,7 +11,7 @@
 			isDefault = true;
 			# a list of extensions can be found here:
 			# https://gitlab.com/rycee/nur-expressions/-/blob/master/pkgs/firefox-addons/addons.json
-			extensions.packages = with inputs.firefox-addons.packages.${pkgs.system}; [
+			extensions.packages = with inputs.firefox-addons.packages.${pkgs.stdenv.hostPlatform.system}; [
 				bitwarden
 				duckduckgo-privacy-essentials
 				return-youtube-dislikes

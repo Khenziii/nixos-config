@@ -1,9 +1,7 @@
 {pkgs, ...}: {
 	services.xserver.enable = true;
 
-	services.desktopManager.pantheon = {
-		enable = true;
-	};
+	services.desktopManager.pantheon.enable = true;
 	# Pantheon enables this by default but we don't need this.
 	services.gnome.gcr-ssh-agent.enable = false;
 
@@ -12,9 +10,17 @@
 		xwayland.enable = true;
 	};
 
-	services.displayManager.sddm = {
+	# TODO: Bring this back later.
+	# services.displayManager.sddm = {
+	# 	enable = false;
+	# 	wayland.enable = false;
+	# };
+	services.xserver.displayManager.lightdm = {
 		enable = true;
-		wayland.enable = false;
+		greeters = {
+			gtk.enable = true;
+			pantheon.enable = false;
+		};
 	};
 
 	# Configure keymap in X11

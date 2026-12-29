@@ -1,4 +1,4 @@
-local change_wallpaper = "~/.config/hypr/external/swww/set-random-wallpaper.sh"
+local change_wallpaper = "~/.config/hypr/external/awww/set-random-wallpaper.sh"
 
 hl.env("AWWW_TRANSITION", "wipe")
 hl.env("AWWW_TRANSITION_STEP", "255")

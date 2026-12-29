@@ -1,4 +1,4 @@
-require("external/swww/swww")
+require("external/awww/awww")
 require("external/rofi")
 require("external/hyprshot")
 require("external/brightnessctl")

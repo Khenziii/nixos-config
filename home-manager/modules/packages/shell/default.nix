@@ -39,6 +39,7 @@
 			gitresetsubmodules = "git-reset-submodules";
 			neofetch = "neowofetch";
 			hyfetch = "neofetch";
+			fusermount = "fusermount3";
 		};
 		init-extra = ''
 			killport() {
@@ -94,7 +95,7 @@
 					return 1
 				fi
 
-				sudo jmtpfs $1
+				aft-mtp-mount "$1"
 			}
 
 			umountandroid() {
@@ -103,7 +104,7 @@
 					return 1
 				fi
 
-				sudo fusermount -u $1
+				fusermount3 -u $1
 			}
 
 			# Converts git remote of the current repo to SSH.

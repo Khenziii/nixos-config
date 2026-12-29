@@ -1,12 +1,26 @@
 {pkgs, ...}: {
 	services.xserver.enable = true;
-	services.displayManager.sddm = {
-		enable = true;
-		package = pkgs.kdePackages.sddm;
-	};
+
+	services.desktopManager.pantheon.enable = true;
+	# Pantheon enables this by default but we don't need this.
+	services.gnome.gcr-ssh-agent.enable = false;
+
 	programs.hyprland = {
 		enable = true;
 		xwayland.enable = true;
+	};
+
+	# TODO: Bring this back later.
+	# services.displayManager.sddm = {
+	# 	enable = false;
+	# 	wayland.enable = false;
+	# };
+	services.xserver.displayManager.lightdm = {
+		enable = true;
+		greeters = {
+			gtk.enable = true;
+			pantheon.enable = false;
+		};
 	};
 
 	# Configure keymap in X11

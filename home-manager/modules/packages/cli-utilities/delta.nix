@@ -1,9 +1,5 @@
 {pkgs, ...}: {
-	home.packages = with pkgs; [
-		delta
-	];
-
-	programs.git.delta = {
+	programs.delta = {
 		enable = true;
 	};
 }

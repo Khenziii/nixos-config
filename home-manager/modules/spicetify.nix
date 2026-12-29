@@ -3,7 +3,7 @@
 	pkgs,
 	...
 }: let
-	spicetify-pkgs = inputs.spicetify-nix.legacyPackages.${pkgs.system};
+	spicetify-pkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in {
 	programs.spicetify = {
 		enable = true;

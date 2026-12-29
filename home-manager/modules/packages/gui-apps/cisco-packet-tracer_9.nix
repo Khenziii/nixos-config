@@ -1,5 +1,5 @@
 {pkgs, ...}: {
 	home.packages = with pkgs; [
-		ciscoPacketTracer8
+		cisco-packet-tracer_9
 	];
 }

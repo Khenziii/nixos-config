@@ -1,5 +1,5 @@
 {pkgs, ...}: {
 	home.packages = with pkgs; [
-		swww
+		android-file-transfer
 	];
 }

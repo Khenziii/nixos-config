@@ -37,6 +37,8 @@
 			compress-video = "compressvideo";
 			git-reset-submodules = "git submodule update --checkout --force --recursive";
 			gitresetsubmodules = "git-reset-submodules";
+			neofetch = "neowofetch";
+			hyfetch = "neofetch";
 		};
 		init-extra = ''
 			killport() {
